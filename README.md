@@ -11,6 +11,12 @@ the configuration changes.
 - `playbook.yml` — installs Nginx, deploys the site, enables the service.
 - `inventory.ini` — example inventory (replace the hostnames/IPs).
 
+## Prerequisites
+
+- Ansible on your control machine
+- One or more Ubuntu/Debian target hosts reachable over SSH with keys
+- Sudo access on the targets
+
 ## Run it
 
 ```bash
@@ -20,12 +26,6 @@ ansible -i inventory.ini webservers -m ping
 # Apply the playbook
 ansible-playbook -i inventory.ini playbook.yml
 ```
-
-## Prerequisites
-
-- Ansible on your control machine
-- One or more Ubuntu/Debian target hosts reachable over SSH with keys
-- Sudo access on the targets
 
 ## What I learned
 
